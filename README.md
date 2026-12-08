@@ -16,7 +16,6 @@ Prototipe portal mini komunitas dan repositori proyek mahasiswa Jurusan Teknolog
 
 * **Website Live (Online):** https://ibnisabil.github.io/ubb-repospace/
 * **Source Code Utama:** [`index.html`](./index.html)
-* **Dokumen Kerangka Ide (.docx):** [`1102211013_IbniSabil_IdeWebsiteMahasiswa.docx`](./1102211013_IbniSabil_IdeWebsiteMahasiswa.docx)
 
 ---
 
